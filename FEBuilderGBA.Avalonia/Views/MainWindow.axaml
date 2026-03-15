@@ -47,10 +47,10 @@
 
     <!-- Status Bar -->
     <Border DockPanel.Dock="Bottom" Background="#E8E8E8" Padding="8,4">
-      <Grid ColumnDefinitions="*,Auto">
-        <TextBlock Grid.Column="0" Name="StatusText" Text="No ROM loaded" />
-        <TextBlock Grid.Column="1" Name="VersionDetectionLabel" Text="" Foreground="Gray" Margin="8,0,0,0" />
-      </Grid>
+      <DockPanel>
+        <TextBlock DockPanel.Dock="Left" Name="StatusText" Text="No ROM loaded" />
+        <TextBlock DockPanel.Dock="Right" Name="VersionDetectionLabel" Text="" Foreground="Gray" HorizontalAlignment="Right" />
+      </DockPanel>
     </Border>
 
     <!-- Toolbar with Easy Mode toggle -->
